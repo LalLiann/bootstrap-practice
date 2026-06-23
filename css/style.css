@@ -1,0 +1,42 @@
+/* all common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* all common css end */
+
+/* header section style start */
+.d-flex {
+    padding: 100px;
+    background: rgba(41, 39, 39, 0.685);
+    color: aliceblue;
+
+}
+/* header section style end */
+/* banner section style start */
+.carousel-inner{
+    height: 900px;
+}
+/* banner section style end */
+
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
+/* header section style start */
+
+/* header section style end */
